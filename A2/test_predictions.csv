@@ -1,0 +1,201 @@
+id,purpose,employment,housing,job,foreign_worker,Credit_Risk,predicted,leaf
+801,education,>=7,for free,skilled,yes,good,bad,L43
+802,radio/tv,>=7,rent,unskilled resident,yes,good,good,L151
+803,furniture/equipment,>=7,own,skilled,yes,good,good,L66
+804,radio/tv,>=7,own,skilled,yes,good,good,L149
+805,new car,unemployed,rent,unemp/unskilled non res,yes,good,good,parent maj.
+806,new car,4<=X<7,own,skilled,yes,bad,good,L99
+807,radio/tv,<1,own,unskilled resident,no,good,bad,L144
+808,radio/tv,>=7,own,skilled,yes,good,good,L149
+809,used car,unemployed,for free,high qualif/self emp/mgmt,yes,good,bad,L173
+810,new car,<1,rent,unemp/unskilled non res,yes,bad,good,parent maj.
+811,business,<1,own,skilled,yes,good,good,L12
+812,radio/tv,4<=X<7,own,unskilled resident,yes,good,good,L138
+813,used car,4<=X<7,own,skilled,yes,bad,good,L175
+814,domestic appliance,1<=X<4,own,skilled,yes,bad,good,L23
+815,new car,4<=X<7,for free,skilled,yes,bad,bad,L95
+816,new car,1<=X<4,rent,skilled,yes,good,good,L102
+817,domestic appliance,1<=X<4,own,skilled,yes,good,good,L23
+818,radio/tv,4<=X<7,rent,skilled,yes,good,good,L137
+819,other,unemployed,own,high qualif/self emp/mgmt,yes,good,good,L123
+820,radio/tv,1<=X<4,own,skilled,yes,bad,good,L128
+821,new car,1<=X<4,own,skilled,yes,good,good,L98
+822,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+823,furniture/equipment,>=7,own,skilled,yes,bad,good,L66
+824,new car,>=7,own,unskilled resident,yes,good,bad,L116
+825,furniture/equipment,<1,own,high qualif/self emp/mgmt,yes,good,good,L58
+826,new car,>=7,own,skilled,yes,good,good,L101
+827,new car,>=7,rent,skilled,yes,bad,bad,L105
+828,business,1<=X<4,own,skilled,yes,bad,good,L4
+829,used car,>=7,for free,skilled,yes,bad,good,L171
+830,business,1<=X<4,for free,skilled,yes,good,good,L1
+831,business,1<=X<4,own,skilled,yes,good,good,L4
+832,new car,<1,rent,skilled,yes,bad,bad,L104
+833,business,>=7,rent,skilled,yes,bad,bad,L20
+834,radio/tv,>=7,own,skilled,yes,good,good,L149
+835,radio/tv,<1,own,unskilled resident,yes,bad,bad,L144
+836,new car,1<=X<4,own,skilled,yes,bad,good,L98
+837,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+838,furniture/equipment,<1,rent,unskilled resident,yes,good,bad,L80
+839,used car,>=7,own,skilled,yes,good,good,L177
+840,radio/tv,>=7,own,skilled,yes,good,good,L149
+841,furniture/equipment,4<=X<7,own,skilled,yes,bad,good,L63
+842,used car,1<=X<4,own,unskilled resident,yes,good,good,L174
+843,repairs,<1,own,skilled,yes,bad,bad,L161
+844,business,4<=X<7,own,skilled,yes,good,good,L8
+845,furniture/equipment,>=7,own,skilled,yes,good,good,L66
+846,furniture/equipment,4<=X<7,own,skilled,yes,good,good,L63
+847,new car,1<=X<4,rent,skilled,yes,bad,good,L102
+848,new car,<1,own,skilled,yes,good,good,L100
+849,radio/tv,4<=X<7,own,skilled,yes,good,good,L136
+850,radio/tv,>=7,own,unskilled resident,yes,bad,good,L150
+851,new car,1<=X<4,rent,skilled,no,bad,good,L83
+852,used car,4<=X<7,own,skilled,yes,good,good,L175
+853,radio/tv,1<=X<4,for free,skilled,yes,good,bad,L125
+854,new car,4<=X<7,for free,unskilled resident,yes,bad,good,parent maj.
+855,new car,>=7,own,skilled,yes,good,good,L101
+856,new car,<1,own,skilled,yes,good,good,L100
+857,retraining,4<=X<7,own,skilled,yes,good,good,L166
+858,furniture/equipment,1<=X<4,for free,skilled,yes,good,bad,L50
+859,new car,1<=X<4,own,skilled,yes,bad,good,L98
+860,new car,1<=X<4,rent,skilled,no,good,good,L83
+861,used car,1<=X<4,own,skilled,yes,good,good,L174
+862,business,1<=X<4,own,skilled,yes,bad,good,L4
+863,radio/tv,<1,own,skilled,yes,bad,good,L143
+864,furniture/equipment,<1,own,unskilled resident,yes,good,good,L70
+865,furniture/equipment,1<=X<4,rent,unskilled resident,yes,bad,good,L74
+866,furniture/equipment,1<=X<4,rent,skilled,yes,good,bad,L73
+867,radio/tv,<1,own,skilled,yes,good,good,L143
+868,furniture/equipment,>=7,own,skilled,yes,good,good,L66
+869,business,>=7,own,skilled,yes,good,good,L18
+870,furniture/equipment,>=7,rent,skilled,yes,good,good,L81
+871,furniture/equipment,4<=X<7,own,skilled,yes,good,good,L63
+872,new car,>=7,own,skilled,no,good,good,L83
+873,business,4<=X<7,own,skilled,yes,good,good,L8
+874,domestic appliance,<1,own,skilled,yes,good,good,L27
+875,furniture/equipment,1<=X<4,own,unskilled resident,yes,good,good,L69
+876,new car,1<=X<4,own,skilled,yes,good,good,L98
+877,radio/tv,<1,for free,high qualif/self emp/mgmt,yes,good,good,L140
+878,radio/tv,>=7,own,skilled,yes,good,good,L149
+879,new car,<1,for free,high qualif/self emp/mgmt,yes,bad,bad,L89
+880,radio/tv,4<=X<7,own,skilled,yes,good,good,L136
+881,used car,4<=X<7,own,high qualif/self emp/mgmt,yes,good,good,L175
+882,used car,1<=X<4,for free,skilled,yes,good,good,L168
+883,new car,>=7,own,skilled,yes,good,good,L101
+884,radio/tv,unemployed,own,unemp/unskilled non res,yes,good,good,L155
+885,furniture/equipment,4<=X<7,own,skilled,yes,bad,good,L63
+886,education,<1,own,skilled,yes,bad,bad,L41
+887,business,4<=X<7,own,skilled,yes,good,good,L8
+888,business,1<=X<4,own,skilled,yes,bad,good,L4
+889,new car,>=7,own,high qualif/self emp/mgmt,yes,good,good,L91
+890,used car,<1,rent,skilled,yes,good,good,L184
+891,business,>=7,own,high qualif/self emp/mgmt,yes,good,good,L17
+892,radio/tv,>=7,own,skilled,yes,good,good,L149
+893,new car,1<=X<4,own,unskilled resident,no,good,good,L85
+894,used car,1<=X<4,own,skilled,yes,good,good,L174
+895,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+896,used car,4<=X<7,own,high qualif/self emp/mgmt,yes,good,good,L175
+897,radio/tv,<1,rent,high qualif/self emp/mgmt,yes,good,bad,parent maj.
+898,furniture/equipment,4<=X<7,own,skilled,no,good,good,L63
+899,furniture/equipment,4<=X<7,rent,unskilled resident,yes,good,good,L76
+900,furniture/equipment,1<=X<4,own,skilled,yes,bad,good,L62
+901,new car,>=7,rent,skilled,yes,bad,bad,L105
+902,new car,<1,own,skilled,yes,good,good,L100
+903,used car,>=7,for free,skilled,yes,good,good,L171
+904,radio/tv,1<=X<4,rent,skilled,yes,good,bad,L131
+905,radio/tv,>=7,own,high qualif/self emp/mgmt,yes,good,good,L147
+906,radio/tv,1<=X<4,rent,high qualif/self emp/mgmt,yes,good,good,L130
+907,new car,4<=X<7,own,unskilled resident,no,good,good,L85
+908,education,1<=X<4,own,skilled,yes,good,bad,L31
+909,used car,<1,own,unskilled resident,yes,good,good,L176
+910,new car,1<=X<4,own,unskilled resident,yes,good,good,L110
+911,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+912,furniture/equipment,<1,own,unskilled resident,yes,bad,good,L70
+913,radio/tv,>=7,own,skilled,yes,good,good,L149
+914,business,>=7,own,skilled,yes,good,good,L18
+915,business,1<=X<4,rent,skilled,yes,bad,bad,L6
+916,other,1<=X<4,own,high qualif/self emp/mgmt,no,bad,bad,L118
+917,used car,1<=X<4,own,skilled,yes,good,good,L174
+918,new car,>=7,own,high qualif/self emp/mgmt,yes,bad,good,L91
+919,furniture/equipment,unemployed,own,skilled,yes,bad,bad,L67
+920,furniture/equipment,>=7,rent,high qualif/self emp/mgmt,yes,bad,good,L81
+921,furniture/equipment,1<=X<4,own,skilled,yes,good,good,L62
+922,radio/tv,4<=X<7,own,high qualif/self emp/mgmt,yes,good,bad,L134
+923,radio/tv,<1,rent,skilled,yes,bad,bad,L145
+924,new car,4<=X<7,rent,skilled,yes,good,bad,L103
+925,furniture/equipment,<1,own,skilled,yes,bad,good,L65
+926,new car,<1,own,skilled,yes,bad,good,L100
+927,furniture/equipment,<1,rent,skilled,yes,good,bad,L79
+928,used car,4<=X<7,for free,skilled,yes,bad,good,L169
+929,radio/tv,>=7,own,skilled,yes,good,good,L149
+930,new car,1<=X<4,own,unskilled resident,yes,good,good,L110
+931,furniture/equipment,<1,own,unskilled resident,no,good,good,L70
+932,radio/tv,<1,own,skilled,yes,bad,good,L143
+933,new car,1<=X<4,own,skilled,yes,good,good,L98
+934,radio/tv,>=7,own,skilled,yes,good,good,L149
+935,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+936,radio/tv,<1,own,high qualif/self emp/mgmt,yes,bad,bad,L141
+937,radio/tv,1<=X<4,own,unskilled resident,yes,bad,good,L129
+938,radio/tv,<1,rent,high qualif/self emp/mgmt,yes,good,bad,parent maj.
+939,education,1<=X<4,for free,skilled,yes,bad,bad,L30
+940,used car,1<=X<4,own,high qualif/self emp/mgmt,yes,good,good,L174
+941,new car,<1,own,high qualif/self emp/mgmt,yes,good,bad,L89
+942,new car,1<=X<4,own,unskilled resident,no,good,good,L85
+943,furniture/equipment,4<=X<7,own,skilled,yes,good,good,L63
+944,new car,4<=X<7,own,unskilled resident,yes,good,bad,L112
+945,furniture/equipment,<1,rent,skilled,yes,good,bad,L79
+946,new car,<1,own,skilled,yes,good,good,L100
+947,furniture/equipment,<1,for free,skilled,yes,bad,good,L52
+948,new car,unemployed,own,high qualif/self emp/mgmt,yes,good,bad,L93
+949,furniture/equipment,<1,own,unskilled resident,yes,bad,good,L70
+950,radio/tv,>=7,own,skilled,yes,bad,good,L149
+951,business,unemployed,own,unemp/unskilled non res,yes,good,bad,L22
+952,business,4<=X<7,own,skilled,yes,bad,good,L8
+953,used car,<1,rent,skilled,yes,bad,good,L184
+954,furniture/equipment,unemployed,own,high qualif/self emp/mgmt,yes,bad,good,L60
+955,new car,1<=X<4,own,skilled,yes,good,good,L98
+956,radio/tv,>=7,rent,high qualif/self emp/mgmt,yes,good,good,L147
+957,radio/tv,>=7,own,unskilled resident,yes,good,good,L150
+958,radio/tv,>=7,own,unskilled resident,yes,good,good,L150
+959,new car,1<=X<4,own,unskilled resident,yes,bad,good,L110
+960,furniture/equipment,>=7,for free,skilled,yes,good,good,L54
+961,radio/tv,>=7,rent,skilled,yes,good,good,parent maj.
+962,new car,1<=X<4,own,skilled,yes,good,good,L98
+963,new car,1<=X<4,own,skilled,yes,good,good,L98
+964,radio/tv,>=7,own,skilled,yes,bad,good,L149
+965,repairs,<1,own,unskilled resident,yes,good,bad,L161
+966,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+967,radio/tv,1<=X<4,own,unskilled resident,yes,bad,good,L129
+968,radio/tv,>=7,rent,high qualif/self emp/mgmt,yes,good,good,L147
+969,radio/tv,4<=X<7,rent,skilled,yes,good,good,L137
+970,new car,1<=X<4,own,unskilled resident,yes,good,good,L110
+971,repairs,1<=X<4,own,skilled,yes,good,bad,L157
+972,new car,1<=X<4,own,unskilled resident,yes,good,good,L110
+973,new car,unemployed,rent,unemp/unskilled non res,yes,bad,good,parent maj.
+974,business,>=7,rent,skilled,yes,bad,bad,L20
+975,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+976,radio/tv,1<=X<4,own,unskilled resident,yes,good,good,L129
+977,radio/tv,1<=X<4,own,skilled,yes,good,good,L128
+978,business,>=7,own,skilled,yes,good,good,L18
+979,new car,>=7,own,unskilled resident,yes,bad,bad,L116
+980,new car,1<=X<4,rent,skilled,yes,bad,good,L102
+981,furniture/equipment,4<=X<7,own,skilled,yes,bad,good,L63
+982,business,unemployed,rent,high qualif/self emp/mgmt,yes,bad,bad,L22
+983,new car,1<=X<4,own,high qualif/self emp/mgmt,yes,good,good,L86
+984,used car,1<=X<4,own,skilled,yes,bad,good,L174
+985,furniture/equipment,4<=X<7,own,unskilled resident,yes,good,good,parent maj.
+986,furniture/equipment,1<=X<4,rent,skilled,yes,good,bad,L73
+987,business,<1,own,skilled,yes,good,good,L12
+988,radio/tv,unemployed,own,skilled,yes,good,good,L153
+989,used car,unemployed,for free,high qualif/self emp/mgmt,yes,good,bad,L173
+990,radio/tv,>=7,own,unskilled resident,yes,good,good,L150
+991,education,<1,own,unskilled resident,yes,good,bad,L41
+992,radio/tv,>=7,own,unskilled resident,yes,good,good,L150
+993,radio/tv,4<=X<7,rent,unskilled resident,yes,good,bad,L139
+994,furniture/equipment,unemployed,own,high qualif/self emp/mgmt,yes,good,good,L60
+995,new car,>=7,own,skilled,yes,good,good,L101
+996,furniture/equipment,4<=X<7,own,unskilled resident,yes,good,good,parent maj.
+997,used car,1<=X<4,own,high qualif/self emp/mgmt,yes,good,good,L174
+998,radio/tv,>=7,own,skilled,yes,good,good,L149
+999,radio/tv,1<=X<4,for free,skilled,yes,bad,bad,L125
+1000,used car,unemployed,own,skilled,yes,good,good,L178

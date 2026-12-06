@@ -1,0 +1,74 @@
+# Usage: python3 naive_bayes.py GermanCredit_Dataset_modified.xlsx
+import sys
+import pandas as pd
+
+FEATURES = ["purpose", "employment", "housing", "job", "foreign_worker"]
+TARGET = "Credit_Risk"
+CLASSES = ["good", "bad"]
+COST = {"good": {"good": 0, "bad": 1}, "bad": {"good": 5, "bad": 0}}
+
+
+def load(path, sheet):
+    df = pd.read_excel(path, sheet_name=sheet, header=1)
+    df = df.rename(columns={df.columns[0]: "id"})
+    for col in FEATURES + [TARGET]:
+        df[col] = df[col].astype(str).str.strip("'")
+    return df
+
+
+def train(df):
+    priors = {c: float((df[TARGET] == c).sum() / len(df)) for c in CLASSES}
+    likelihoods = {}
+    for f in FEATURES:
+        likelihoods[f] = {}
+        for c in CLASSES:
+            rows = df[df[TARGET] == c]
+            counts = rows[f].value_counts()
+            likelihoods[f][c] = {v: counts.get(v, 0) / len(rows) for v in df[f].unique()}
+    return priors, likelihoods
+
+
+def predict(row, priors, likelihoods):
+    scores = {}
+    for c in CLASSES:
+        score = priors[c]
+        for f in FEATURES:
+            score *= likelihoods[f][c][row[f]]
+        scores[c] = score
+    return max(scores, key=scores.get), scores
+
+
+def main():
+    path = sys.argv[1]
+    train_df = load(path, "Training Dataset")
+    test_df = load(path, "Testing Dataset")
+
+    priors, likelihoods = train(train_df)
+    print("Priors:", priors)
+    for f in FEATURES:
+        print("\n" + f)
+        for v in sorted(likelihoods[f]["good"]):
+            print(f"  {v}: P(v|good) = {likelihoods[f]['good'][v]:.4f}, P(v|bad) = {likelihoods[f]['bad'][v]:.4f}")
+
+    results = []
+    for _, row in test_df.iterrows():
+        label, scores = predict(row, priors, likelihoods)
+        results.append({"id": row["id"], "score_good": scores["good"], "score_bad": scores["bad"],
+                        "predicted": label, "actual": row[TARGET]})
+    results = pd.DataFrame(results)
+    results.to_csv("predictions.csv", index=False)
+
+    cm = {a: {p: 0 for p in CLASSES} for a in CLASSES}
+    for a, p in zip(results["actual"], results["predicted"]):
+        cm[a][p] += 1
+    cost = sum(cm[a][p] * COST[a][p] for a in CLASSES for p in CLASSES)
+    accuracy = (cm["good"]["good"] + cm["bad"]["bad"]) / len(results)
+
+    print("\nConfusion matrix (rows = actual, columns = predicted):")
+    print(pd.DataFrame(cm).T[CLASSES])
+    print("Accuracy:", accuracy)
+    print("Cost score:", cost)
+
+
+if __name__ == "__main__":
+    main()

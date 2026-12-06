@@ -1,0 +1,264 @@
+GERMAN CREDIT DATASET, EXPLORATION REPORT (1000 records)
+
+Attribute: checking_status
+Description : Status of existing checking account, in Deutsche Mark
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    no checking                         count=394 (39.4%)
+    <0                                  count=274 (27.4%)
+    0<=X<200                            count=269 (26.9%)
+    >=200                               count=63 (6.3%)
+
+Attribute: duration
+Description : Duration in months
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : continuous
+Min/Max/Range: 4 / 72 / 68
+Average     : 20.90
+Top 3 values:
+    24         count=184 (18.4%)
+    12         count=179 (17.9%)
+    18         count=113 (11.3%)
+
+Attribute: credit_history
+Description : Credit history (credits taken, paid back duly, delays, critical accounts)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 5
+Values:
+    existing paid                       count=530 (53.0%)
+    critical/other existing credit      count=293 (29.3%)
+    delayed previously                  count=88 (8.8%)
+    all paid                            count=49 (4.9%)
+    no credits/all paid                 count=40 (4.0%)
+
+Attribute: purpose
+Description : Purpose of the credit (car, television, …)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 10
+Values:
+    radio/tv                            count=280 (28.0%)
+    new car                             count=234 (23.4%)
+    furniture/equipment                 count=181 (18.1%)
+    used car                            count=103 (10.3%)
+    business                            count=97 (9.7%)
+    education                           count=50 (5.0%)
+    repairs                             count=22 (2.2%)
+    domestic appliance                  count=12 (1.2%)
+    other                               count=12 (1.2%)
+    retraining                          count=9 (0.9%)
+
+Attribute: credit_amount
+Description : Credit amount
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : continuous
+Min/Max/Range: 250 / 18424 / 18174
+Average     : 3271.26
+Top 3 values:
+    1393       count=3 (0.3%)
+    1262       count=3 (0.3%)
+    1478       count=3 (0.3%)
+
+Attribute: savings_status
+Description : Status of savings account/bonds, in Deutsche Mark
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 5
+Values:
+    <100                                count=603 (60.3%)
+    no known savings                    count=183 (18.3%)
+    100<=X<500                          count=103 (10.3%)
+    500<=X<1000                         count=63 (6.3%)
+    >=1000                              count=48 (4.8%)
+
+Attribute: employment
+Description : Present employment, in number of years
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 5
+Values:
+    1<=X<4                              count=339 (33.9%)
+    >=7                                 count=253 (25.3%)
+    4<=X<7                              count=174 (17.4%)
+    <1                                  count=172 (17.2%)
+    unemployed                          count=62 (6.2%)
+
+Attribute: installment_commitment
+Description : Installment rate in percentage of disposable income
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    4                                   count=476 (47.6%)
+    2                                   count=231 (23.1%)
+    3                                   count=157 (15.7%)
+    1                                   count=136 (13.6%)
+
+Attribute: personal_status
+Description : Personal status (married, single, …) and sex
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    male single                         count=548 (54.8%)
+    female div/dep/mar                  count=310 (31.0%)
+    male mar/wid                        count=92 (9.2%)
+    male div/sep                        count=50 (5.0%)
+
+Attribute: other_parties
+Description : Other debtors / guarantors
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 3
+Values:
+    none                                count=907 (90.7%)
+    guarantor                           count=52 (5.2%)
+    co applicant                        count=41 (4.1%)
+
+Attribute: residence_since
+Description : Present residence since X years
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    4                                   count=413 (41.3%)
+    2                                   count=308 (30.8%)
+    3                                   count=149 (14.9%)
+    1                                   count=130 (13.0%)
+
+Attribute: property_magnitude
+Description : Property (e.g. real estate)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    car                                 count=332 (33.2%)
+    real estate                         count=282 (28.2%)
+    life insurance                      count=232 (23.2%)
+    no known property                   count=154 (15.4%)
+
+Attribute: age
+Description : Age in years
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : continuous
+Min/Max/Range: 19 / 75 / 56
+Average     : 35.55
+Top 3 values:
+    27         count=51 (5.1%)
+    26         count=50 (5.0%)
+    23         count=48 (4.8%)
+
+Attribute: other_payment_plans
+Description : Other installment plans (banks, stores)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 3
+Values:
+    none                                count=814 (81.4%)
+    bank                                count=139 (13.9%)
+    stores                              count=47 (4.7%)
+
+Attribute: housing
+Description : Housing (rent, own, …)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 3
+Values:
+    own                                 count=713 (71.3%)
+    rent                                count=179 (17.9%)
+    for free                            count=108 (10.8%)
+
+Attribute: existing_credits
+Description : Number of existing credits at this bank
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    1                                   count=633 (63.3%)
+    2                                   count=333 (33.3%)
+    3                                   count=28 (2.8%)
+    4                                   count=6 (0.6%)
+
+Attribute: job
+Description : Job
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 4
+Values:
+    skilled                             count=630 (63.0%)
+    unskilled resident                  count=200 (20.0%)
+    high qualif/self emp/mgmt           count=148 (14.8%)
+    unemp/unskilled non res             count=22 (2.2%)
+
+Attribute: num_dependents
+Description : Number of people being liable to provide maintenance for
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 2
+Values:
+    1                                   count=845 (84.5%)
+    2                                   count=155 (15.5%)
+
+Attribute: own_telephone
+Description : Telephone (yes,no)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 2
+Values:
+    none                                count=596 (59.6%)
+    yes                                 count=404 (40.4%)
+
+Attribute: foreign_worker
+Description : Foreign worker (yes,no)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 2
+Values:
+    yes                                 count=963 (96.3%)
+    no                                  count=37 (3.7%)
+
+Attribute: Credit_Risk
+Description : (target / class label)
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 2
+Values:
+    good                                count=700 (70.0%)
+    bad                                 count=300 (30.0%)
+
+Attribute: age_group (discretized age)
+Description : age bucketed into 5 life-stage groups
+Count       : 1000
+Missing     : 0 (0.0%)
+Type        : categorical
+Cardinality : 5
+Values:
+    25-34 (Young Adult)                 count=399 (39.9%)
+    35-49 (Established Adult)           count=327 (32.7%)
+    19-24 (Young)                       count=149 (14.9%)
+    50-64 (Mature Adult)                count=102 (10.2%)
+    65+ (Senior)                        count=23 (2.3%)
